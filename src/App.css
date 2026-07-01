@@ -1,38 +1,257 @@
-.App {
-  text-align: center;
+body {
+  margin: 0;
+  font-family: 'inter',Arial, sans-serif;
+  background: #f7f8f9;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Center the mobile screen */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+/* Mobile Card */
+.card {
+  width: 360px;
   min-height: 100vh;
+  height: auto;
+  background: #ffffff;
+  padding: 24px;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+}
+
+/* Welcome Page */
+.welcome-content {
+  width: 100%;
+}
+
+/* Heading */
+h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin-bottom: 12px;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 14px;
+  color: #8b8b8b;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Normal paragraph */
+p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Input Fields */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Create Button */
+.create-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  background: #6c25ff;
   color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+.create-btn:hover {
+  background: #5a1fd1;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  background: #ceb8ff;
+  color: #1f1f1f;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #c2a9ff;
+}
+
+/* Radio Buttons */
+.radio-group {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+
+/* ===================== */
+/* Account Settings Page */
+/* ===================== */
+
+.account-card {
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.account-title {
+  margin: 0;
+  padding: 18px 20px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f1f1f;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+}
+
+.profile-image {
+  position: relative;
+}
+
+.profile-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.camera-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  background: #6c25ff;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  border: 2px solid white;
+}
+
+.profile-details {
+  margin-left: 15px;
+}
+
+.profile-details h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #1f1f1f;
+}
+
+.profile-details p {
+  margin: 5px 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.account-text {
+  padding: 0 20px 20px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.divider {
+  border: none;
+  border-top: 1px dashed #d9d9d9;
+  margin: 0 20px;
+}
+
+/* ===================== */
+/* Create Account Labels */
+/* ===================== */
+
+.input-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6c25ff;
+  margin: 12px 0 6px;
+}
+
+.required {
+  color: red;
+}
+
+.agency-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin: 15px 0 10px;
+}
+
+.create-card {
+  justify-content: flex-start;
+  min-height: 640px;
+  height: auto;
+  overflow-y: auto;
+}
+
+/* Login Page Button */
+.login-submit-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: #cbcbcb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Welcome Page */
+.welcome-card {
+  justify-content: flex-end;
+}
+
+/* Login Page */
+.login-card {
+  justify-content: flex-start;
 }
